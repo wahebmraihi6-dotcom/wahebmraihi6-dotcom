@@ -109,5 +109,5 @@
   <i>"People's lives don't end when they die. It ends when they lose faith."</i> <br>
   <b>— Itachi Uchiha (Naruto)</b>
   <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
+  <img src="[https://capsule-render.vercel.app/api?](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4vL7lGJXbNIC4DPkotsd08BymABr60jnEriwLvpzCNg&s=10)" type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
 </div>
